@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>芸莘书院生活指南</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: linear-gradient(135deg, #1e5799 0%, #207cca 100%);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .section {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .section h2 {
+            color: #1e5799;
+            border-bottom: 2px solid #eaeaea;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+        .section h3 {
+            color: #207cca;
+            margin: 20px 0 10px;
+            font-size: 1.4rem;
+        }
+        .quick-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .nav-card {
+            background: #f0f7ff;
+            border: 1px solid #cce0ff;
+            border-radius: 8px;
+            padding: 15px;
+            flex: 1;
+            min-width: 150px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+        .nav-card:hover {
+            background: #e1eeff;
+            transform: translateY(-3px);
+        }
+        .nav-card a {
+            color: #1e5799;
+            text-decoration: none;
+            font-weight: bold;
+            display: block;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .info-card {
+            background: #f9f9f9;
+            border-left: 4px solid #1e5799;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .info-card h4 {
+            color: #1e5799;
+            margin-bottom: 10px;
+        }
+        .contribution-box {
+            background: #fff8e1;
+            border: 1px solid #ffd54f;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #666;
+            border-top: 1px solid #eaeaea;
+        }
+        @media (max-width: 768px) {
+            .quick-nav {
+                flex-direction: column;
+            }
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>芸莘书院校园生活指南</h1>
+            <p>学生自建的信息共享平台</p>
+        </header>
+
+        <!-- 主页板块 -->
+        <section id="home" class="section">
+            <img src="images/logo.png" style="height: 60px; margin-right: 15px; vertical-align: middle;">
+            <h2>网站介绍</h2>
+            <p>这是一个由芸莘书院学生自发创建的信息共享平台，旨在帮助同学们更好地适应校园生活，弥补信息差。</p>
+            
+            <h3>快速导航</h3>
+            <div class="quick-nav">
+                <div class="nav-card"><a href="#study">学习资源</a></div>
+                <div class="nav-card"><a href="#life">书院生活</a></div>
+                <div class="nav-card"><a href="#activities">书院活动</a></div>
+                <div class="nav-card"><a href="#practical">实用信息</a></div>
+                <div class="nav-card"><a href="#community">互助社区</a></div>
+            </div>
+            
+            <h3>贡献指南</h3>
+            <div class="contribution-box">
+                <p>欢迎同学们补充和更新信息！请确保信息真实准确。</p>
+                <p>如果您发现信息有误或需要更新，请联系管理员。</p>
+            </div>
+        </section>
+
+        <!-- 学习资源板块 -->
+        <section id="study" class="section">
+            <h2>学习资源</h2>
+            
+            <h3>学习网站链接</h3>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>学校官网</h4>
+                    <p><a href="https://www.szpt.edu.cn" target="_blank">https://www.szpt.edu.cn</a></p>
+                    <p>学校官方网站</p>
+                </div>
+                <div class="info-card">
+                    <h4>教务系统</h4>
+                    <p><a href="https://jwxt.szpt.edu.cn" target="_blank">https://jwxt.szpt.edu.cn</a></p>
+                    <p>课程、选课、成绩查询</p>
+                </div>
+            </div>
+            
+            <h3>选修课推荐清单</h3>
+            <table>
+                <tr>
+                    <th>课程名称</th>
+                    <th>任课教师</th>
+                    <th>难度</th>
+                    <th>推荐指数</th>
+                </tr>
+                <tr>
+                    <td>摄影基础</td>
+                    <td>王老师</td>
+                    <td>简单</td>
+                    <td>★★★★</td>
+                </tr>
+                <tr>
+                    <td>创业管理</td>
+                    <td>李老师</td>
+                    <td>简单</td>
+                    <td>★★★★★</td>
+                </tr>
+            </table>
+            
+            <h3>图书馆使用指南</h3>
+            <p>图书馆开放时间：8:30-22:00，借书需携带校园卡</p>
+            
+            <h3>论文工具推荐</h3>
+            <ul>
+                <li>知网</li>
+                <li>万方数据</li>
+                <li>维普资讯</li>
+            </ul>
+            
+            <h3>各科老师的期末考核方案</h3>
+            <table>
+                <tr>
+                    <th>课程名称</th>
+                    <th>考核方式</th>
+                    <th>成绩比例</th>
+                </tr>
+                <tr>
+                    <td>高等数学</td>
+                    <td>闭卷考试</td>
+                    <td>平时30%+期末70%</td>
+                </tr>
+                <tr>
+                    <td>大学英语</td>
+                    <td>闭卷考试+口语测试</td>
+                    <td>平时40%+期末60%</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- 校园生活板块 -->
+        <section id="life" class="section">
+            <h2>校园生活</h2>
+            
+            <h3>饭堂推荐</h3>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>锦园第三食堂麻辣烫</h4>
+                    <img src="images/canteen1.jpg" style="width: 100%; max-width: 250px;">
+                    <p>位置: 锦园第三食堂一楼</p>
+                    <p>推荐指数: ★★★★★</p>
+                    <p>特色: 麻辣烫</p>
+                </div>
+                <div class="info-card">
+                    <h4>锦园第一食堂自选餐</h4>
+                    <img src="images/canteen1_1.jpg" style="width: 100%; max-width: 250px;">
+                    <p>位置: 锦园第一饭堂二楼</p>
+                    <p>推荐指数: ★★★★</p>
+                    <p>特色: 糖醋里脊</p>
+                </div>
+            </div>
+            
+            <h3>校园周边美食推荐</h3>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>校门口小吃街</h4>
+                    <p>位置: 学校正门</p>
+                    <p>推荐指数: ★★★★</p>
+                </div>
+                <div class="info-card">
+                    <h4>周边商场美食</h4>
+                    <p>位置: 附近商场</p>
+                    <p>推荐指数: ★★★★★</p>
+                </div>
+            </div>
+            
+            <h3>超市购物指南</h3>
+            <p>校内超市：生活用品齐全，价格合理；校外超市：选择更多，价格更优惠</p>
+            
+            <h3>宿舍设施使用指南</h3>
+            <p>宿舍配备：空调、热水器、独立卫生间</p>
+        </section>
+
+        <!-- 校园活动板块 -->
+        <section id="activities" class="section">
+            <h2>校园活动</h2>
+            
+            <h3>本月活动预告</h3>
+            <table>
+                <tr>
+                    <th>活动名称</th>
+                    <th>日期</th>
+                    <th>地点</th>
+                </tr>
+                <tr>
+                    <td>新生迎新晚会</td>
+                    <td>9月15日</td>
+                    <td>学校大礼堂</td>
+                </tr>
+                <tr>
+                    <td>校园歌手大赛</td>
+                    <td>9月25日</td>
+                    <td>学生活动中心</td>
+                </tr>
+            </table>
+            
+            <h3>社会实践活动</h3>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>社区志愿服务</h4>
+                    <p>时间: 每周六</p>
+                    <p>联系人: 学生会</p>
+                </div>
+                <div class="info-card">
+                    <h4>企业参观学习</h4>
+                    <p>时间: 每月一次</p>
+                    <p>联系人: 各学院</p>
+                </div>
+            </div>
+            
+            <h3>义工活动</h3>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>支教活动</h4>
+                    <p>时间: 寒暑假</p>
+                    <p>联系人: 青年志愿者协会</p>
+                </div>
+                <div class="info-card">
+                    <h4>环保宣传</h4>
+                    <p>时间: 不定期</p>
+                    <p>联系人: 环保社团</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 实用信息板块 -->
+        <section id="practical" class="section">
+            <h2>实用信息</h2>
+            
+            <h3>校园高清全景地图</h3>
+            <p>校园全景地图链接：待补充</p>
+            
+            <h3>高清奖学金申请指南</h3>
+            <p>奖学金申请时间：每年10月，需按时提交成绩单和申请表</p>
+            
+            <h3>证明文件办理流程</h3>
+            <table>
+                <tr>
+                    <th>证明类型</th>
+                    <th>办理地点</th>
+                    <th>办理时间</th>
+                </tr>
+                <tr>
+                    <td>学生证明</td>
+                    <td>教务处</td>
+                    <td>工作日</td>
+                </tr>
+                <tr>
+                    <td>成绩单打印</td>
+                    <td>教务自助机</td>
+                    <td>全天</td>
+                </tr>
+            </table>
+            
+            <h3>助学金和贫困补助申请</h3>
+            <p>助学金申请：家庭困难证明+申请表，每年10月申请</p>
+            
+            <h3>校车时刻表</h3>
+            <p>校车时刻表：早班7:00，晚班22:00，每20分钟一班</p>
+            
+            <h3>简历模板库</h3>
+            <ul>
+                <li>通用简历模板</li>
+                <li>技术类简历模板</li>
+                <li>文科类简历模板</li>
+            </ul>
+            
+            <h3>证书考试指南</h3>
+            <table>
+                <tr>
+                    <th>证书名称</th>
+                    <th>考试时间</th>
+                    <th>报名方式</th>
+                </tr>
+                <tr>
+                    <td>英语四级</td>
+                    <td>6月/12月</td>
+                    <td>学校统一报名</td>
+                </tr>
+                <tr>
+                    <td>计算机二级</td>
+                    <td>3月/9月</td>
+                    <td>网上报名</td>
+                </tr>
+            </table>
+            
+            <h3>竞赛参与指南</h3>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>创新创业大赛</h4>
+                    <p>时间: 每年4月</p>
+                    <p>主办方: 创新创业学院</p>
+                </div>
+                <div class="info-card">
+                    <h4>技能竞赛</h4>
+                    <p>时间: 各学院自行安排</p>
+                    <p>主办方: 各学院</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 互助社区板块 -->
+        <section id="community" class="section">
+            <h2>互助社区</h2>
+            
+            <h3>新生答疑专区</h3>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>问: 如何办理校园卡？</h4>
+                    <p>答: 到校园卡中心办理，需携带身份证和学生证</p>
+                </div>
+                <div class="info-card">
+                    <h4>问: 宿舍网络怎么开通？</h4>
+                    <p>答: 到网络中心申请，按月缴费</p>
+                </div>
+            </div>
+            
+            <h3>生活经验分享</h3>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>选课技巧</h4>
+                    <p>提前了解老师评价，避开热门时间段</p>
+                </div>
+                <div class="info-card">
+                    <h4>食堂攻略</h4>
+                    <p>避开用餐高峰，可节省排队时间</p>
+                </div>
+            </div>
+            
+            <h3>二手课本交易</h3>
+            <table>
+                <tr>
+                    <th>书籍名称</th>
+                    <th>新旧程度</th>
+                    <th>联系方式</th>
+                </tr>
+                <tr>
+                    <td>高等数学</td>
+                    <td>九成新</td>
+                    <td>张同学 138****1234</td>
+                </tr>
+                <tr>
+                    <td>大学英语</td>
+                    <td>八成新</td>
+                    <td>李同学 139****5678</td>
+                </tr>
+            </table>
+            
+            <h3>软件工具推荐</h3>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>Office办公软件</h4>
+                    <p>用途: 文档处理</p>
+                    <p>获取方式: 学校正版软件平台</p>
+                </div>
+                <div class="info-card">
+                    <h4>专业设计软件</h4>
+                    <p>用途: 课程设计</p>
+                    <p>获取方式: 实验室电脑</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>芸莘书院生活指南 &copy; 2025 - 学生自建平台</p>
+        </footer>
+    </div>
+</body>
+</html>
